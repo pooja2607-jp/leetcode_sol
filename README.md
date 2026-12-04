@@ -21,6 +21,7 @@
 | [0414-third-maximum-number](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0455-assign-cookies) |
 | [1140-stone-game-ii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1140-stone-game-ii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1386-cinema-seat-allocation](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1386-cinema-seat-allocation) |
 | [1872-stone-game-viii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2029-stone-game-ix) |
@@ -77,6 +78,7 @@
 | [0202-happy-number](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0268-missing-number) |
 | [1140-stone-game-ii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1140-stone-game-ii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1510-stone-game-iv](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1927-sum-game) |
