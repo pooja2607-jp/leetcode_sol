@@ -28,6 +28,7 @@
 | [1872-stone-game-viii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -55,6 +56,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1386-cinema-seat-allocation](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1386-cinema-seat-allocation) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -223,6 +225,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0455-assign-cookies) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Sliding Window
@@ -319,4 +322,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0287-find-the-duplicate-number) |
+## Simulation
+|  |
+| ------- |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2154-keep-multiplying-found-values-by-two) |
 <!---LeetCode Topics End-->
