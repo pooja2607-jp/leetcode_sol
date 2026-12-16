@@ -30,6 +30,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1386-cinema-seat-allocation](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1386-cinema-seat-allocation) |
+| [1656-design-an-ordered-stream](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1656-design-an-ordered-stream) |
 | [1872-stone-game-viii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -62,6 +63,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1386-cinema-seat-allocation](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1386-cinema-seat-allocation) |
+| [1656-design-an-ordered-stream](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1656-design-an-ordered-stream) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/pooja2607-jp/leetcode_sol/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -345,4 +347,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0069-sqrtx) |
+## Design
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1656-design-an-ordered-stream) |
+## Data Stream
+|  |
+| ------- |
+| [1656-design-an-ordered-stream](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1656-design-an-ordered-stream) |
 <!---LeetCode Topics End-->
