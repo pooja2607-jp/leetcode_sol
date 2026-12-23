@@ -304,6 +304,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0367-valid-perfect-square) |
+| [0374-guess-number-higher-or-lower](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0374-guess-number-higher-or-lower) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/pooja2607-jp/leetcode_sol/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/pooja2607-jp/leetcode_sol/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Counting
@@ -369,4 +370,5 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/pooja2607-jp/leetcode_sol/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
